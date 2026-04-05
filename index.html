@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rumah Kopi — Specialty Coffee</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- =========================================
+         NAVIGATION
+    ========================================= -->
+    <nav class="navbar">
+      <div class="nav-logo">
+        <span class="logo-mark">☕</span>
+        <span class="logo-text">Rumah Kopi</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#proses">Proses</a></li>
+        <li><a href="#testimoni">Ulasan</a></li>
+        <li><a href="#kontak" class="btn-nav">Kunjungi Kami</a></li>
+      </ul>
+    </nav>
+
+    <!-- =========================================
+         HERO SECTION
+    ========================================= -->
+    <header class="hero">
+      <div class="hero-bg-text">KOPI</div>
+      <div class="hero-content">
+        <p class="hero-label">Specialty Coffee — Solo, Jawa Tengah</p>
+        <h1 class="hero-title">
+          Secangkir <em>rasa</em><br />
+          yang tak terlupakan.
+        </h1>
+        <p class="hero-desc">
+          Kami meracik biji kopi pilihan dari berbagai penjuru nusantara
+          dengan penuh kesabaran dan keahlian, untuk menghadirkan cita rasa
+          terbaik di setiap tegukan Anda.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn-primary">Lihat Menu</a>
+          <a href="#proses" class="btn-ghost">Cara Kami Bekerja ↓</a>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="hero-img-card hero-img-main">
+          <div class="img-placeholder main-img">
+            <span class="img-icon">☕</span>
+            <span class="img-caption">Single Origin Pour Over</span>
+          </div>
+        </div>
+        <div class="hero-img-card hero-img-small">
+          <div class="img-placeholder small-img">
+            <span class="img-icon">🫘</span>
+            <span class="img-caption">Fresh Roast Beans</span>
+          </div>
+        </div>
+        <div class="hero-badge">
+          <span class="badge-number">5+</span>
+          <span class="badge-text">Tahun<br />Pengalaman</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- =========================================
+         STATS BAR (Box Model Demo)
+    ========================================= -->
+    <section class="stats-bar">
+      <div class="stat-item">
+        <span class="stat-number">12</span>
+        <span class="stat-label">Jenis Biji Kopi</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">4.9</span>
+        <span class="stat-label">Rating Google</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">2K+</span>
+        <span class="stat-label">Pelanggan Setia</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">18</span>
+        <span class="stat-label">Pilihan Menu</span>
+      </div>
+    </section>
+
+    <!-- =========================================
+         TENTANG (Flexbox Demo)
+    ========================================= -->
+    <section class="tentang" id="tentang">
+      <div class="tentang-inner">
+        <div class="tentang-text">
+          <p class="section-label">— Tentang Kami</p>
+          <h2 class="section-title">
+            Lebih dari sekadar<br /><em>kopi biasa.</em>
+          </h2>
+          <p class="tentang-desc">
+            Rumah Kopi lahir dari kecintaan mendalam terhadap kopi Indonesia.
+            Setiap biji kopi yang kami gunakan dipilih langsung dari petani
+            lokal terpercaya di Aceh, Toraja, Flores, dan Jawa.
+          </p>
+          <p class="tentang-desc">
+            Kami percaya bahwa proses yang baik menghasilkan rasa yang luar biasa.
+            Dari pemilihan biji, pemanggangan, hingga penyeduhan — semuanya
+            dilakukan dengan standar tertinggi.
+          </p>
+          <div class="tentang-features">
+            <div class="feature-chip">✦ Single Origin</div>
+            <div class="feature-chip">✦ Freshly Roasted</div>
+            <div class="feature-chip">✦ Direct Trade</div>
+            <div class="feature-chip">✦ Specialty Grade</div>
+          </div>
+        </div>
+        <div class="tentang-visual">
+          <div class="visual-card-stack">
+            <div class="v-card v-card-back">
+              <div class="img-placeholder v-img">
+                <span class="img-icon">🌱</span>
+                <span class="img-caption">Coffee Farm, Toraja</span>
+              </div>
+            </div>
+            <div class="v-card v-card-front">
+              <div class="img-placeholder v-img v-img-alt">
+                <span class="img-icon">🔥</span>
+                <span class="img-caption">Roasting Process</span>
+              </div>
+              <div class="v-card-tag">Dipanggang Segar Setiap Pagi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         MENU (Grid Layout Demo)
+    ========================================= -->
+    <section class="menu" id="menu">
+      <div class="menu-header">
+        <p class="section-label">— Menu Kami</p>
+        <h2 class="section-title">Pilihan untuk<br /><em>setiap suasana.</em></h2>
+        <div class="menu-tabs">
+          <button class="tab active">Semua</button>
+          <button class="tab">Espresso</button>
+          <button class="tab">Manual Brew</button>
+          <button class="tab">Non-Coffee</button>
+        </div>
+      </div>
+
+      <!-- Grid Layout -->
+      <div class="menu-grid">
+
+        <!-- Featured item (wide) -->
+        <div class="menu-card menu-card--featured">
+          <div class="menu-card-img">
+            <span class="menu-icon">☕</span>
+          </div>
+          <div class="menu-card-body">
+            <span class="menu-tag">Terlaris</span>
+            <h3 class="menu-name">Signature Latte</h3>
+            <p class="menu-origin">Blend: Aceh Gayo + Flores</p>
+            <p class="menu-desc">
+              Perpaduan sempurna antara espresso bold dengan susu segar,
+              menghasilkan rasa creamy yang seimbang dengan sentuhan karamel alami.
+            </p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 35.000</span>
+              <button class="btn-order">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Regular items -->
+        <div class="menu-card">
+          <div class="menu-card-img">
+            <span class="menu-icon">🫖</span>
+          </div>
+          <div class="menu-card-body">
+            <span class="menu-tag menu-tag--new">Baru</span>
+            <h3 class="menu-name">V60 Pour Over</h3>
+            <p class="menu-origin">Single Origin: Toraja Sapan</p>
+            <p class="menu-desc">Bersih, cerah, floral. Metode tetes untuk jiwa yang sabar.</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 42.000</span>
+              <button class="btn-order">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-img">
+            <span class="menu-icon">🧊</span>
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-name">Cold Brew Tonic</h3>
+            <p class="menu-origin">Origin: Washed Java</p>
+            <p class="menu-desc">Dingin, segar, dengan rasa jeruk sitrus yang menggugah selera.</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 38.000</span>
+              <button class="btn-order">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-img">
+            <span class="menu-icon">🌸</span>
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-name">Rose Oat Latte</h3>
+            <p class="menu-origin">Non-Coffee / Plant-based</p>
+            <p class="menu-desc">Kelembutan susu oat bertemu aroma bunga mawar yang halus.</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 33.000</span>
+              <button class="btn-order">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-img">
+            <span class="menu-icon">⚡</span>
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-name">Double Ristretto</h3>
+            <p class="menu-origin">Espresso: Blend Nusantara</p>
+            <p class="menu-desc">Dua shot ristretto untuk Anda yang butuh awalan hari yang kuat.</p>
+            <div class="menu-footer">
+              <span class="menu-price">Rp 28.000</span>
+              <button class="btn-order">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Banner card -->
+        <div class="menu-card menu-card--banner">
+          <p class="banner-sub">Spesial Hari Ini</p>
+          <h3 class="banner-title">Dapatkan free<br />pastry untuk<br />setiap pembelian<br />2 minuman.</h3>
+          <span class="banner-emoji">🥐</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================
+         PROSES (Flexbox + Box Model)
+    ========================================= -->
+    <section class="proses" id="proses">
+      <div class="proses-header">
+        <p class="section-label">— Cara Kami Bekerja</p>
+        <h2 class="section-title">Dari ladang ke<br /><em>cangkir Anda.</em></h2>
+      </div>
+      <div class="proses-steps">
+        <div class="step">
+          <div class="step-number">01</div>
+          <div class="step-icon">🌿</div>
+          <h3 class="step-title">Seleksi Biji</h3>
+          <p class="step-desc">
+            Kami memilih langsung biji kopi specialty grade dari petani
+            mitra terpercaya di berbagai daerah Indonesia.
+          </p>
+        </div>
+        <div class="step-connector">——————</div>
+        <div class="step">
+          <div class="step-number">02</div>
+          <div class="step-icon">🔥</div>
+          <h3 class="step-title">Pemanggangan</h3>
+          <p class="step-desc">
+            Setiap batch dipanggang segar setiap pagi menggunakan
+            profil roast yang disesuaikan dengan karakteristik biji.
+          </p>
+        </div>
+        <div class="step-connector">——————</div>
+        <div class="step">
+          <div class="step-number">03</div>
+          <div class="step-icon">⚗️</div>
+          <h3 class="step-title">Penyeduhan</h3>
+          <p class="step-desc">
+            Barista terlatih kami menyeduh setiap kopi dengan metode
+            yang paling sesuai untuk mengoptimalkan rasa terbaik.
+          </p>
+        </div>
+        <div class="step-connector">——————</div>
+        <div class="step">
+          <div class="step-number">04</div>
+          <div class="step-icon">✨</div>
+          <h3 class="step-title">Sajikan</h3>
+          <p class="step-desc">
+            Kopi tiba di tangan Anda dalam kondisi sempurna,
+            siap memberikan pengalaman rasa yang tak terlupakan.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         TESTIMONI (Grid)
+    ========================================= -->
+    <section class="testimoni" id="testimoni">
+      <div class="testimoni-header">
+        <p class="section-label">— Ulasan Pelanggan</p>
+        <h2 class="section-title">Kata mereka<br />tentang kami.</h2>
+      </div>
+      <div class="testimoni-grid">
+        <div class="testi-card testi-card--highlight">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">
+            Kopi paling enak yang pernah saya minum di Solo. V60 Toraja-nya
+            benar-benar membuka mata saya tentang kopi specialty Indonesia.
+          </p>
+          <div class="testi-author">
+            <div class="testi-avatar">AR</div>
+            <div>
+              <div class="testi-name">Arya Ramadhan</div>
+              <div class="testi-role">Coffee Enthusiast</div>
+            </div>
+            <div class="testi-stars">★★★★★</div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">
+            Tempatnya nyaman, WiFi kencang, kopinya mantap. Jadi langganan
+            tetap buat work from cafe setiap Senin pagi!
+          </p>
+          <div class="testi-author">
+            <div class="testi-avatar">DS</div>
+            <div>
+              <div class="testi-name">Dinda Salsabila</div>
+              <div class="testi-role">Freelance Designer</div>
+            </div>
+            <div class="testi-stars">★★★★★</div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">
+            Signature Latte-nya sempurna — tidak terlalu manis, tekstur susunya
+            silky banget. Recommended banget buat yang baru mulai kenal kopi!
+          </p>
+          <div class="testi-author">
+            <div class="testi-avatar">FK</div>
+            <div>
+              <div class="testi-name">Faiz Kurniawan</div>
+              <div class="testi-role">Mahasiswa UNS</div>
+            </div>
+            <div class="testi-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         KONTAK / FOOTER
+    ========================================= -->
+    <footer class="footer" id="kontak">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-mark">☕</span>
+            <span class="logo-text">Rumah Kopi</span>
+          </div>
+          <p class="footer-tagline">
+            Merayakan kopi nusantara,<br />satu cangkir dalam satu waktu.
+          </p>
+          <div class="footer-social">
+            <a href="#" class="social-btn">IG</a>
+            <a href="#" class="social-btn">TK</a>
+            <a href="#" class="social-btn">WA</a>
+          </div>
+        </div>
+        <div class="footer-info">
+          <h4 class="footer-info-title">Jam Buka</h4>
+          <p>Senin – Jumat: 07.00 – 22.00</p>
+          <p>Sabtu – Minggu: 08.00 – 23.00</p>
+        </div>
+        <div class="footer-info">
+          <h4 class="footer-info-title">Lokasi</h4>
+          <p>Jl. Slamet Riyadi No. 88</p>
+          <p>Solo, Jawa Tengah 57141</p>
+        </div>
+        <div class="footer-info">
+          <h4 class="footer-info-title">Kontak</h4>
+          <p>info@rumahkopi.id</p>
+          <p>+62 812-3456-7890</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Rumah Kopi. Dibuat dengan ❤️ untuk pencinta kopi Indonesia.</p>
+        <p class="footer-credit">Tugas Pemrograman Web</p>
+      </div>
+    </footer>
+
+  </body>
+</html>
